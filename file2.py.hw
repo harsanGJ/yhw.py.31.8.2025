@@ -1,0 +1,5 @@
+def calaulate_tuple_product(number):
+    product = 1
+    for num in numbers:
+        product *=num
+    return product
